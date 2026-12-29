@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbf8f5">
+<title>The Everyday Edit — 2027</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{--bg:#fbf8f5;--paper:#fff;--ink:#342e31;--muted:#81777c;--line:#eee5e7;--pink:#f5dfe6;--rose:#d69aae;--plum:#75495d;--sage:#dce8df;--sageink:#567363;--lav:#e9e3f4;--gold:#f3ead8;--shadow:0 8px 28px rgba(91,61,73,.045);font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-size:14px;line-height:1.5}.app{max-width:1440px;margin:auto;min-height:100vh;display:flex}
+aside{width:226px;flex:0 0 226px;padding:27px 15px;background:#fffdfa;border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:100vh;position:sticky;top:0;height:100vh}
+.brand{font:500 25px/1.05 'Playfair Display',Georgia,serif;padding:0 12px 8px}.brand em{display:block;font-style:italic;color:var(--plum)}.brand-sub{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:0 12px 26px}
+.nav-label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#a59ba0;padding:14px 12px 5px}
+nav button{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;color:#635b60;text-align:left;padding:11px 12px;margin:2px 0;border-radius:12px;font:500 13px 'DM Sans',sans-serif;cursor:pointer;transition:.15s}
+nav button:hover{background:#faf3f5}nav button[aria-current=page]{background:#f5e6eb;color:var(--plum);font-weight:700}
+.ico{width:18px;text-align:center;font-size:15px}.side-bottom{margin-top:auto;padding:13px 12px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+main{flex:1;min-width:0;padding:35px clamp(20px,3.5vw,54px) 65px;max-width:1210px;margin:auto}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:24px}.eyebrow{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#9b8d94}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:500;margin:0}h1{font-size:clamp(34px,4vw,48px);line-height:1.12;letter-spacing:-.03em}h2{font-size:21px}h3{font-size:16px}.sub{color:var(--muted);margin:7px 0 0;font-size:13px}
+.top-date{font-size:11px;color:var(--muted);text-align:right}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0;box-shadow:var(--shadow)}.span-12{grid-column:span 12}.span-8{grid-column:span 8}.span-7{grid-column:span 7}.span-6{grid-column:span 6}.span-5{grid-column:span 5}.span-4{grid-column:span 4}.soft{background:#fbf0f3;border-color:#f1dce4}.sage{background:#f1f6f2;border-color:#e1ebe3}.lav{background:#f5f2fa;border-color:#e9e3f4}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.small{font-size:11px;color:var(--muted)}.tiny{font-size:10px;color:var(--muted)}.big{font:500 34px 'Playfair Display',Georgia,serif;color:var(--plum);line-height:1.15}.metric-row{display:flex;gap:20px;flex-wrap:wrap;margin-top:16px}.metric{min-width:80px}.metric strong{display:block;font:500 23px 'Playfair Display',Georgia,serif;color:var(--plum)}.metric span{font-size:10px;color:var(--muted)}
+.bar{height:8px;border-radius:20px;background:#f0e7ea;overflow:hidden;margin:12px 0 7px}.bar i{display:block;height:100%;border-radius:20px;background:var(--plum)}.bar.sagebar i{background:#789783}
+.btn{border:0;border-radius:10px;background:var(--plum);color:white;padding:9px 13px;font:600 11px 'DM Sans',sans-serif;cursor:pointer}.btn.light{background:#f4e5eb;color:var(--plum)}.btn.ghost{background:transparent;color:var(--plum);border:1px solid var(--line)}.btn.danger{background:#f7e9e9;color:#9a5656}.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.actions{display:flex;gap:7px;flex-wrap:wrap}.row{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.task{display:flex;align-items:flex-start;gap:10px;padding:11px 0;border-bottom:1px solid #f1ebed}.task:last-child{border:0}.task input,.check input{width:17px;height:17px;accent-color:var(--plum);margin:2px 0 0;flex:none}.task-main{flex:1;min-width:0}.task-name{font-size:12px;font-weight:600}.task.done .task-name{text-decoration:line-through;color:#a49aa0}.task-meta{font-size:10px;color:var(--muted);margin-top:3px}.pill{font-size:10px;border-radius:7px;padding:4px 7px;background:#f7edf1;color:var(--plum);white-space:nowrap}.pill.green{background:#e8f0e9;color:var(--sageink)}.pill.gold{background:#f7f0e3;color:#8a7043}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.weekday{border:1px solid var(--line);background:#fffdfa;border-radius:12px;padding:9px 4px;text-align:center;min-height:75px}.weekday.today{background:#f7e9ee;border-color:#e7cbd5}.weekday b{display:block;font-size:10px;color:var(--muted);font-weight:500}.weekday strong{display:block;font:500 20px 'Playfair Display',serif;margin:3px 0}.dot{width:5px;height:5px;background:var(--rose);border-radius:50%;display:inline-block;margin:0 2px}
+.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.calhead{text-align:center;font-size:10px;color:var(--muted);padding:6px}.calday{background:#fff;border:1px solid var(--line);border-radius:9px;min-height:88px;padding:6px;min-width:0}.calday.mutedday{opacity:.35}.calday.today{border:2px solid var(--rose)}.calnum{font-size:10px;color:var(--muted)}.calitem{font-size:9px;line-height:1.25;padding:3px 4px;border-radius:5px;background:#f7e8ee;color:var(--plum);margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+form.inline{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}input,select{font:inherit;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:9px 10px;background:#fff;min-width:0}form.inline input[type=text]{flex:1;min-width:160px}
+.class-row{padding:12px 0;border-bottom:1px solid #f1ebed}.class-row:last-child{border:0}.class-name{font-weight:600;font-size:12px}.class-detail{font-size:10px;color:var(--muted);margin-top:3px}
+.heart-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:14px 0}.heart{border:0;background:transparent;color:#e8d9df;font-size:19px;padding:0;cursor:pointer}.heart.active{color:var(--plum)}
+.habitline{display:flex;align-items:center;gap:9px;padding:8px 0;border-bottom:1px solid #f2edef}.habitline:last-child{border:0}.habitline input{width:16px;height:16px;accent-color:var(--plum)}
+.fieldlabel{font-size:10px;color:var(--muted);display:block;margin:9px 0 4px}.empty{padding:18px 0;color:var(--muted);font-size:12px}.footnote{font-size:10px;color:var(--muted);margin-top:14px}
+@media(max-width:900px){aside{width:190px;flex-basis:190px}.span-8,.span-7,.span-5,.span-4{grid-column:span 6}}
+@media(max-width:680px){.app{display:block}aside{position:sticky;top:0;z-index:10;width:100%;height:auto;min-height:0;padding:8px 9px;border-right:0;border-bottom:1px solid var(--line);display:block}.brand,.brand-sub,.nav-label,.side-bottom{display:none}nav{display:flex;overflow-x:auto;gap:4px;scrollbar-width:none}nav button{width:auto;flex:none;padding:9px 11px;margin:0;font-size:11px;gap:6px}main{padding:22px 14px 45px}.topline{margin-bottom:19px}.top-date{display:none}.grid{gap:11px}.span-8,.span-7,.span-5,.span-4,.span-6{grid-column:span 12}.card{padding:16px;border-radius:15px}.week{gap:4px}.weekday{min-height:65px;padding:7px 2px}.weekday strong{font-size:17px}.calday{min-height:57px;padding:4px}.calitem{height:5px;font-size:0;padding:0}.calendar{gap:3px}}
+</style>
+</head>
+<body><div class="app"><aside>
+<div class="brand">The Everyday <em>Edit.</em></div><div class="brand-sub">Your life, in progress</div>
+<div class="nav-label">Your space</div><nav id="nav"></nav>
+<div class="side-bottom">A little progress every day.<br>♡ Your 2027 planner</div>
+</aside><main id="main"></main></div>
+<script>
+const seed=[
+['Course Expectations & Acknowledgement; Essay Requirement Review Quiz','2027-01-14','American National Government'],
+['Chapter 1 Quiz','2027-01-17','American National Government'],
+['Getting Started / Orientation / Audio Introduction; Homework 1','2027-01-17','Medical Terminology'],
+['Student Orientation Quiz; Dealing with Nervousness Reflection','2027-01-17','Public Speaking'],
+['Drawing RBC, WBC, NFP','2027-01-16','A&P II'],
+['Connect Chapter 18','2027-01-19','A&P II','Syllabus labels this date Sunday; verify in course site.'],
+['Chapter 2 Quiz; Political Theory Essay','2027-01-24','American National Government'],
+['Introduction Speech Video Submission','2027-01-24','Public Speaking'],
+['Case Studies; Homework 2','2027-01-24','Medical Terminology'],
+['Connect Chapter 20; Exam 1','2027-01-26','A&P II','Exam 1 date appears as 1/25/2026 in syllabus; interpreted as 1/25/2027. Verify in course site.'],
+['Chapter 3 Quiz; Constitution Assignment','2027-01-31','American National Government'],
+['Introduction Speech Reflection','2027-01-31','Public Speaking'],
+['Spelling Worksheet; Homework 3','2027-01-31','Medical Terminology'],
+['Listening Discussion Reflection','2027-02-07','Public Speaking'],
+['Chapter 4 Quiz; Chapter 5 Quiz; Amendments Quiz','2027-02-07','American National Government'],
+['Homework 4','2027-02-07','Medical Terminology'],
+['Connect Chapter 19; EKG Drawing; SA Node Drawing; Exam 2; Lab Exam 1','2027-02-09','A&P II','Syllabus gives Connect Ch. 19 due 2/09, drawings by 2/04, Exam 2 and Lab Exam 1 due 2/08. See separate entries below.'],
+['EKG Drawing; SA Node Drawing','2027-02-04','A&P II'],
+['Exam 2; Lab Exam 1','2027-02-08','A&P II'],
+['Demonstration Speech Outline Draft; Quiz 1 (Ch. 1, 6, 8, 11)','2027-02-14','Public Speaking'],
+['Chapter 6 Quiz; Chapter 7 Quiz','2027-02-14','American National Government'],
+['Homework 5','2027-02-14','Medical Terminology'],
+['Connect Chapter 21; Immune System Drawing','2027-02-23','A&P II','Drawing due by 2/23; Connect Ch. 21 due 2/23.'],
+['Demonstration Speech Video Submission','2027-02-21','Public Speaking'],
+['Pronunciation Exercises; Homework 6','2027-02-21','Medical Terminology'],
+['Chapter 8 Quiz; Media Paper','2027-02-21','American National Government'],
+['Informative Speech Topic Selection; Demonstration Speech Reflection','2027-02-28','Public Speaking'],
+['Chapter 9 Quiz','2027-02-28','American National Government'],
+['Homework 7','2027-02-28','Medical Terminology'],
+['Connect Chapter 22; Gas Laws Drawing; Exam 3','2027-03-02','A&P II','Exam 3 and drawing due 3/02 per syllabus.'],
+['Informative Speech Draft Outline','2027-03-07','Public Speaking'],
+['Chapter 10 Quiz; Social Responsibility Assignment; Chapter 11 Quiz','2027-03-07','American National Government'],
+['Midterm Exam; Homework 8','2027-03-07','Medical Terminology'],
+['Exam 3','2027-03-07','A&P II'],
+['Informative Speech Submission','2027-03-14','Public Speaking'],
+['Chapter 12 Quiz','2027-03-14','American National Government'],
+['Case Studies; Homework 9','2027-03-14','Medical Terminology'],
+['Exam 4; Lab Exam 2','2027-03-15','A&P II'],
+['Impromptu Speech Video Submission; Informative Speech Reflection','2027-03-21','Public Speaking'],
+['Chapter 13 Quiz','2027-03-21','American National Government'],
+['Impromptu Speech Reflection; Persuasive Speech Topic Selection','2027-03-28','Public Speaking'],
+['Government Branches Assignment','2027-03-28','American National Government'],
+['Spelling Worksheet; Homework 10','2027-03-28','Medical Terminology'],
+['Connect Chapter 23','2027-03-30','A&P II'],
+['Persuasive Speech Outline Draft','2027-04-04','Public Speaking'],
+['Chapter 15 Quiz; Exam','2027-04-04','American National Government'],
+['Homework 11','2027-04-04','Medical Terminology'],
+['Connect Chapter 24; Nephron Drawings','2027-04-06','A&P II','Connect Chapter 24 due 4/06; nephron drawings by 4/05.'],
+['Quiz 2 (Ch. 9, 13, 14); Persuasive Speech Submission','2027-04-11','Public Speaking'],
+['Chapter 16 Quiz','2027-04-11','American National Government'],
+['Homework 12','2027-04-11','Medical Terminology'],
+['Nephron Drawings','2027-04-05','A&P II'],
+['Connect Chapter 27; Exam 5','2027-04-13','A&P II','Connect Chapter 27 due 4/07; Exam 5 due 4/13.'],
+['Persuasive Speech Reflection; Personal Speaking Reflection','2027-04-18','Public Speaking'],
+['Chapter 17 Quiz','2027-04-18','American National Government'],
+['Pronunciation Exercises; Homework 13','2027-04-18','Medical Terminology'],
+['Connect Chapters 28 & 29','2027-04-14','A&P II'],
+['Lab Exam 3','2027-04-26','A&P II'],
+['Final Project','2027-04-26','American National Government'],
+['Final Exam window opens','2027-04-26','Medical Terminology','Available 4/26 through 5/1; must be completed before midnight 5/1. One attempt, no retakes.'],
+['Final Exam','2027-05-01','Medical Terminology','Last day; complete before midnight.'],
+['Exam 6','2027-04-29','A&P II'],
+['Spring term ends','2027-05-01','All courses']
+].map((x,i)=>({id:'t'+i,title:x[0],date:x[1],course:x[2],note:x[3]||'',done:false}));;
+const KEY='everyday_edit_2027_v1';
+const courses=['Public Speaking','American National Government','Human Anat & Physio II w/Lab','Medical Terminology'];
+let state;try{state=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!state||!Array.isArray(state.tasks))state={tasks:seed,habits:{},goals:{},workouts:{},notes:'',challenge:30,challengeStart:'2027-01-01'};
+const save=()=>localStorage.setItem(KEY,JSON.stringify(state));
+const $=s=>document.querySelector(s), main=$('#main'), nav=$('#nav');
+let page='Overview', month=new Date(2027,0,1), selectedDate='2027-01-11', courseFilter='All', statusFilter='Open', query='';
+const icons={'Overview':'⌂','Calendar':'▦','Fitness':'♡','School':'✧','Assignments':'✓','Nursing Prep':'✚','Goals':'☆','Settings':'⚙'};
+const dateFmt=s=>new Date(s+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>new Date().toISOString().slice(0,10);
+const sorted=()=>[...state.tasks].sort((a,b)=>a.date.localeCompare(b.date));
+const openTasks=()=>state.tasks.filter(t=>!t.done);
+const pct=(n,d)=>d?Math.round(n/d*100):0;
+function header(title,sub){return `<div class="topline"><div><div class="eyebrow">THE EVERYDAY EDIT · 2027</div><h1>${title}</h1><p class="sub">${sub}</p></div><div class="top-date">${new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}<br><span>Make room for what matters.</span></div></div>`}
+function card(title,body,cls='span-6',extra=''){return `<section class="card ${cls} ${extra}"><div class="card-head"><h2>${title}</h2></div>${body}</section>`}
+function bar(n,cls=''){return `<div class="bar ${cls}"><i style="width:${Math.max(0,Math.min(100,n))}%"></i></div>`}
+function task(t){return `<div class="task ${t.done?'done':''}"><input type="checkbox" ${t.done?'checked':''} aria-label="Complete assignment" onchange="toggleTask('${t.id}')"><div class="task-main"><div class="task-name">${esc(t.title)}</div><div class="task-meta">${esc(t.course)} · ${dateFmt(t.date)}</div>${t.note?`<div class="task-meta">${esc(t.note)}</div>`:''}</div><span class="pill ${t.done?'green':''}">${t.done?'Complete':'Due'}</span></div>`}
+function toggleTask(id){let t=state.tasks.find(x=>x.id===id);if(t){t.done=!t.done;save();render()}}
+function navBuild(){nav.innerHTML=Object.keys(icons).map(n=>`<button onclick="go('${n}')" aria-current="${page===n?'page':'false'}"><span class="ico">${icons[n]}</span>${n}</button>`).join('')}
+function go(n){page=n;render()}
+function addAssignment(e){e.preventDefault();let f=e.target;state.tasks.push({id:'custom'+Date.now(),title:f.title.value.trim(),date:f.date.value,course:f.course.value,note:'',done:false});save();render()}
+function overview(){
+let done=state.tasks.filter(t=>t.done).length, next=sorted().filter(t=>!t.done).slice(0,5);
+let weekStart=new Date();let day=weekStart.getDay();weekStart.setDate(weekStart.getDate()-day);
+let days=Array.from({length:7},(_,i)=>{let d=new Date(weekStart);d.setDate(d.getDate()+i);let s=d.toISOString().slice(0,10),has=state.tasks.some(t=>t.date===s&&!t.done);return `<div class="weekday ${s===today()?'today':''}"><b>${d.toLocaleDateString('en-US',{weekday:'short'})}</b><strong>${d.getDate()}</strong>${has?'<span class="dot"></span>':''}</div>`}).join('');
+let habits=['Move my body','Drink water','Study or review','Reset one small space','Skincare / personal care','Read a little','Plan tomorrow'];
+let hk=today(),checks=habits.filter((_,i)=>state.habits[hk+'-'+i]).length;
+return header('Hello, you. ♡','A little progress every day. Your school, routines, and goals in one place.')+
+`<div class="grid">
+${card('A year in progress',`<div class="big">${done} <span style="font-size:16px;color:var(--muted)">assignments completed</span></div>${bar(pct(done,state.tasks.length))}<div class="metric-row"><div class="metric"><strong>${openTasks().length}</strong><span>still to do</span></div><div class="metric"><strong>${state.tasks.length}</strong><span>total due dates</span></div><div class="metric"><strong>${courses.length}</strong><span>spring classes</span></div></div>`,'span-7','soft')}
+${card('Your next steps',next.map(task).join('')||'<div class="empty">You are all caught up. Enjoy the breathing room.</div>','span-5')}
+${card('My week',`<div class="week">${days}</div><p class="small" style="margin-top:12px">Dots mark days with upcoming school deadlines.</p><div class="actions"><button class="btn light" onclick="go('Calendar')">Open calendar</button></div>`,'span-7')}
+${card('Daily rituals',`<div class="row between"><span class="small">${dateFmt(hk)}</span><span class="pill green">${checks} / ${habits.length} complete</span></div>${habits.map((h,i)=>`<label class="habitline"><input type="checkbox" ${state.habits[hk+'-'+i]?'checked':''} onchange="state.habits['${hk}-${i}']=this.checked;save();render()"><span>${h}</span></label>`).join('')}`,'span-5')}
+${card('Your road to nursing',`<div class="big">One semester at a time.</div><p class="sub">AA → RN → BSN</p>${bar(0,'sagebar')}<div class="small">Current focus: build a strong foundation and finish Spring 2027 well.</div><div class="actions" style="margin-top:14px"><button class="btn light" onclick="go('School')">View school hub</button></div>`,'span-6','sage')}
+${card('Fitness & wellbeing',`<div class="big">${Object.values(state.workouts).filter(Boolean).length} <span style="font-size:15px">workouts checked off</span></div><p class="sub">Build consistency without making every day an all-or-nothing day.</p><div class="actions"><button class="btn light" onclick="go('Fitness')">Open fitness tracker</button></div>`,'span-6')}
+</div>`
+}
+function calendar(){
+let y=month.getFullYear(),m=month.getMonth(),first=new Date(y,m,1).getDay(),count=new Date(y,m+1,0).getDate(),cells='';
+for(let i=0;i<first;i++)cells+='<div class="calday mutedday"></div>';
+for(let d=1;d<=count;d++){let s=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`,items=state.tasks.filter(t=>t.date===s);cells+=`<div class="calday ${s===today()?'today':''}"><div class="calnum">${d}</div>${items.slice(0,3).map(t=>`<div class="calitem" title="${esc(t.title)}">${esc(t.title)}</div>`).join('')}${items.length>3?`<div class="tiny">+${items.length-3} more</div>`:''}</div>`}
+return header('Calendar','Your deadlines, plans, and important dates in one view.')+`<section class="card"><div class="card-head"><button class="btn light" onclick="changeMonth(-1)">←</button><h2>${month.toLocaleDateString('en-US',{month:'long',year:'numeric'})}</h2><button class="btn light" onclick="changeMonth(1)">→</button></div><div class="calendar">${['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(d=>`<div class="calhead">${d}</div>`).join('')}${cells}</div></section><section class="card" style="margin-top:15px"><div class="card-head"><h2>Deadlines this month</h2><span class="pill">${state.tasks.filter(t=>t.date.startsWith(`${y}-${String(m+1).padStart(2,'0')}`)).length} items</span></div>${sorted().filter(t=>t.date.startsWith(`${y}-${String(m+1).padStart(2,'0')}`)).map(task).join('')||'<div class="empty">No deadlines added for this month.</div>'}</section>`
+}
+function assignments(){
+let list=sorted().filter(t=>(courseFilter==='All'||t.course===courseFilter)&&(statusFilter==='All'||(statusFilter==='Open'&&!t.done)||(statusFilter==='Complete'&&t.done))&&(`${t.title} ${t.course}`.toLowerCase().includes(query.toLowerCase())));
+return header('Assignments','Every deadline in one place. Check things off as you finish them.')+`<section class="card"><form class="inline" onsubmit="addAssignment(event)"><input name="title" type="text" placeholder="New assignment or task" required><input name="date" type="date" required><select name="course">${courses.map(c=>`<option>${c}</option>`).join('')}</select><button class="btn">Add</button></form><div class="row" style="flex-wrap:wrap;margin:8px 0 12px"><input type="search" placeholder="Search assignments" value="${esc(query)}" oninput="query=this.value;render()" style="flex:1"><select onchange="courseFilter=this.value;render()"><option>All</option>${courses.map(c=>`<option ${courseFilter===c?'selected':''}>${c}</option>`).join('')}</select><select onchange="statusFilter=this.value;render()">${['Open','Complete','All'].map(s=>`<option ${statusFilter===s?'selected':''}>${s}</option>`).join('')}</select></div>${list.map(task).join('')||'<div class="empty">Nothing matches those filters.</div>'}</section><p class="footnote">Due dates were transcribed from the uploaded Spring 2027 syllabi. Check Canvas for changes, instructor announcements, and any dates listed as TBA.</p>`
+}
+function school(){
+return header('School','Your road to nursing. Focus on the semester in front of you.')+`<div class="grid">${card('Spring 2027',`<div class="big">4 classes</div><p class="sub">January 11 – May 1 · Lake-Sumter State College</p>${bar(0,'sagebar')}<p class="small">Your current semester checklist. Mark each class complete when the term is finished.</p>${courses.map((c,i)=>`<div class="class-row"><div class="row between"><div><div class="class-name">${c}</div><div class="class-detail">Spring full term · 2027</div></div><label class="row" style="padding:0;margin:0;border:0"><input type="checkbox" ${state.goals['class'+i]?'checked':''} onchange="state.goals['class'+i]=this.checked;save();render()"></label></div></div>`).join('')}`,'span-7','soft')}${card('Academic focus',`<div class="big">Strong foundations.</div><p class="sub">Keep up with weekly work, review science concepts often, and protect time for studying.</p><div class="actions"><button class="btn light" onclick="go('Assignments')">See all due dates</button><button class="btn ghost" onclick="go('Nursing Prep')">Nursing prep</button></div>`,'span-5','sage')}${card('Study routine',`<p class="small">A simple repeatable study session</p>${['Check upcoming deadlines','Review lecture notes','Practice active recall','Complete one assignment','Write down questions to revisit'].map((x,i)=>`<label class="habitline"><input type="checkbox" id="study${i}"><span>${x}</span></label>`).join('')}`,'span-6')}${card('Course workload',courses.map(c=>`<div class="class-row"><div class="row between"><span class="class-name">${c}</span><span class="pill">${state.tasks.filter(t=>t.course===c&&!t.done).length} open</span></div></div>`).join(''),'span-6')}</div>`
+}
+function fitness(){
+let total=Object.values(state.workouts).filter(Boolean).length;
+return header('Fitness','Consistency over perfection. Make movement fit real life.')+`<div class="grid">${card('Your movement challenge',`<div class="big">${total} <span style="font-size:15px">sessions completed</span></div><p class="sub">Choose your own goal and check off each workout day.</p><label class="fieldlabel">Challenge goal</label><input type="number" min="1" max="365" value="${state.challenge}" onchange="state.challenge=Math.max(1,Number(this.value)||30);save();render()" style="width:100px">${bar(pct(total,state.challenge))}<div class="small">${Math.max(0,state.challenge-total)} sessions to go</div>`,'span-7','soft')}${card('Weekly movement',`<p class="small">Tap a day when you complete a workout or intentional movement session.</p>${Array.from({length:7},(_,i)=>{let d=new Date();d.setDate(d.getDate()-d.getDay()+i);let key=d.toISOString().slice(0,10);return `<label class="habitline"><input type="checkbox" ${state.workouts[key]?'checked':''} onchange="state.workouts['${key}']=this.checked;save();render()"><span>${d.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'})}</span></label>`}).join('')}`,'span-5','sage')}${card('My fitness intentions',`<div class="big">Move because you deserve to feel good.</div><p class="sub">Track strength, walks, Pilates, stretching, or whatever movement works for you.</p><div class="actions"><button class="btn light" onclick="go('Goals')">Review my goals</button></div>`,'span-12')}</div>`
+}
+function nursing(){
+return header('Nursing prep','Keep building toward your next step in nursing school.')+`<div class="grid">${card('TEAS 7 preparation',`<div class="metric-row"><div class="metric"><strong>70</strong><span>previous practice score</span></div><div class="metric"><strong>90</strong><span>target score</span></div></div>${bar(70/90*100)}<p class="small">Use this as a starting point. Update your practice score as you go.</p><label class="fieldlabel">Latest practice score</label><input type="number" min="0" max="100" value="${state.teasScore??70}" onchange="state.teasScore=Number(this.value);save();render()"><div class="small" style="margin-top:7px">Current gap to target: ${Math.max(0,90-(state.teasScore??70))} points</div>`,'span-7','lav')}${card('Study areas',`<p class="small">Check off topics as you review them.</p>${['Reading','Math','Science','English and Language Usage','Timed practice tests','Review missed questions'].map((x,i)=>`<label class="habitline"><input type="checkbox" ${state.goals['teas'+i]?'checked':''} onchange="state.goals['teas'+i]=this.checked;save()"><span>${x}</span></label>`).join('')}`,'span-5')}${card('Study notes',`<textarea id="nursingNotes" style="width:100%;min-height:130px;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit" placeholder="Topics to revisit, questions, resources...">${esc(state.nursingNotes||'')}</textarea><div class="actions" style="margin-top:8px"><button class="btn" onclick="state.nursingNotes=document.getElementById('nursingNotes').value;save();alert('Study notes saved on this device.')">Save notes</button></div>`,'span-12')}</div>`
+}
+function goals(){
+let goals=['Pass all four Spring classes','Build a consistent movement routine','Make time for personal care','Stay ahead of assignments','Create a calm, organized home','Keep moving toward nursing','Protect time to rest','Build confidence in science','Be present with family','Celebrate small wins'];
+return header('Goals','A vision for the year, broken into manageable steps.')+`<div class="grid">${card('My top 10 for 2027',`<div class="big">${goals.filter((g,i)=>state.goals['goal'+i]).length} / 10</div>${bar(pct(goals.filter((g,i)=>state.goals['goal'+i]).length,10))}${goals.map((g,i)=>`<label class="habitline"><input type="checkbox" ${state.goals['goal'+i]?'checked':''} onchange="state.goals['goal'+i]=this.checked;save();render()"><span>${g}</span></label>`).join('')}`,'span-7','soft')}${card('A note to yourself',`<p class="sub">What matters most this year?</p><textarea id="yearNote" style="width:100%;min-height:200px;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit" placeholder="Write a reminder, intention, or vision for your year...">${esc(state.notes)}</textarea><div class="actions" style="margin-top:8px"><button class="btn" onclick="state.notes=document.getElementById('yearNote').value;save();alert('Your note is saved on this device.')">Save note</button></div>`,'span-5','sage')}</div>`
+}
+function settings(){
+return header('Settings','Make your planner work the way you do.')+`<div class="grid">${card('Your planner data',`<p class="sub">Your assignments, checklists, and notes are saved in this browser on this device.</p><div class="actions"><button class="btn light" onclick="exportData()">Export backup</button><label class="btn ghost" style="display:inline-flex;align-items:center;gap:6px">Import backup<input type="file" accept="application/json" style="display:none" onchange="importData(event)"></label></div><p class="footnote">For syncing between your phone and computer, this version needs a shared database or sign-in system. Local browser storage alone does not sync across devices.</p>`,'span-7')}${card('Assignment list',`<div class="big">${state.tasks.length}</div><p class="sub">School due dates currently loaded.</p><button class="btn light" onclick="go('Assignments')">Manage assignments</button>`,'span-5')}${card('Reset options',`<p class="sub">You can restore the original syllabus assignment list if you want to start over. This removes custom assignments and completion marks.</p><button class="btn danger" onclick="if(confirm('Restore the original syllabus assignment list? Custom assignments and completion marks will be lost.')){state.tasks=seed.map(t=>({...t}));save();render()}">Restore syllabus assignments</button>`,'span-12')}</div>`
+}
+function changeMonth(n){month=new Date(month.getFullYear(),month.getMonth()+n,1);render()}
+function exportData(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));a.download='everyday-edit-2027-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let v=JSON.parse(r.result);if(!Array.isArray(v.tasks))throw Error();state=v;save();render();alert('Backup imported.')}catch(_){alert('That backup file could not be read.')}};r.readAsText(f)}
+function render(){navBuild();let content={Overview:overview,Calendar:calendar,Fitness:fitness,School:school,Assignments:assignments,'Nursing Prep':nursing,Goals:goals,Settings:settings};main.innerHTML=content[page]()}
+render();
+</script></body></html>
